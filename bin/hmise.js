@@ -29,7 +29,7 @@ const color = {
 };
 
 const DEFAULT_CONFIG = {
-  devText: 'hmise was made by HMISE.',
+  devText: 'Created By HMISE-org. THIS IS NOT TO BE TAMPERED WITH OR MESSED UP!',
   notifyTitle: 'hmise',
   notifyText: 'This is a test notification from hmise.',
   updateRepo: 'HMISE-org/hmise-terminal',
