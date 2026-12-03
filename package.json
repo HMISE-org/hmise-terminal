@@ -1,6 +1,6 @@
 {
   "name": "hmise-terminal",
-  "version": "1.0.0",
+  "version": "1.4.1",
   "description": "hmise - a terminal command with its own commands",
   "bin": { "hmise": "bin/hmise.js" },
   "engines": { "node": ">=16" },
