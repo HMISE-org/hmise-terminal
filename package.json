@@ -1,0 +1,9 @@
+{
+  "name": "hmise-terminal",
+  "version": "1.0.0",
+  "description": "hmise - a terminal command with its own commands",
+  "bin": { "hmise": "bin/hmise.js" },
+  "engines": { "node": ">=16" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/HMISE-org/hmise-terminal.git" }
+}
