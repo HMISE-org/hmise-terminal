@@ -27,7 +27,6 @@ Run `hmise config` (or open the file yourself). Settings live in:
 
 ```json
 {
-  "devText": "hmise was made by HMISE.",
   "notifyTitle": "hmise",
   "notifyText": "This is a test notification from hmise.",
   "updateRepo": "HMISE-org/hmise-terminal"
