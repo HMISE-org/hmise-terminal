@@ -8,11 +8,6 @@
 
 3. Open a NEW terminal and run `hmise -help`.
 
-## Change what `dev` says
-    hmise dev set Made by Xander
-    hmise dev reset
-(or edit `devText` in ~/.hmise/config.json)
-
 ## Change what `notify` says
     hmise notify -title My Title
     hmise notify -text My message
